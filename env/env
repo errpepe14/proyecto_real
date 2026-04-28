@@ -1,0 +1,12 @@
+# WordPress DB
+WP_DB_NAME=wordpress
+WP_DB_USER=wp_user
+WP_DB_PASSWORD=wp_pass
+
+# MySQL root
+MYSQL_ROOT_PASSWORD=rootpass
+
+# Drupal DB
+DRUPAL_DB_NAME=drupal
+DRUPAL_DB_USER=drupal_user
+DRUPAL_DB_PASSWORD=drupal_pass
